@@ -39,15 +39,9 @@
 
 ## Consumindo um serviço RESTful.
 * Na classe principal, que contém o método main( ), serão adicionados:
-
-***
-Um logger, para enviar a saída ao console.
-
-***
-A RestTemplate, um template fornecido pelo próprio Spring como exemplo, que usa a biblioteca Jackson JSON para processar a informação de entrada.
-
-***
-O CommandLineRunner, responsável por executar a Rest Template.
+1. Um logger, para enviar a saída ao console.
+1. A RestTemplate, um template fornecido pelo próprio Spring como exemplo, que usa a biblioteca Jackson JSON para processar a informação de entrada.
+1. O CommandLineRunner, responsável por executar a Rest Template.
 
 ## Consumindo um serviço RESTful.
 * Classe principal
